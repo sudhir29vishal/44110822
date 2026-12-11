@@ -1,0 +1,41 @@
+genai vs ai:
+ai 
+-predicts and classifies decide labwl score forecast
+-data should be structured and task specific
+-eg: regression algorithm decision tree
+-eg: email spam detection
+
+gen ai
+-it creates new thing
+-text image code
+-huge, mostly unstructured data
+-eg: drafting email with help of gen ai app or api
+
+role: gemini chatgpt claude or copilot , be like an email assistant for mall.
+
+context or context window:
+the maximum token the model can consider at once.
+
+task and information:
+-always keep length of draft within 200 words
+-only reply about college academics , dont reply to every mail
+
+instructions:
+dont say about timing , dont make a conversation about
+
+system prompt:
+-zero short
+
+structured outputs:
+role prompt
+instruction
+contextual
+
+chain of thought:
+
+token: chunk of text that model processes.(both input what give and outputs what )
+
+token:
+
+hallucination:
+
