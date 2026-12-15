@@ -1,0 +1,121 @@
+course_id,title,provider,level,hours,skills_taught,prerequisite_id
+DA001,Data Analytics: Python Foundations 1,OpenLearn Academy,Beginner,4,Python;Data Analytics;Hands-on Practice,
+DA002,Data Analytics: SQL Foundations 2,SkillPath,Beginner,5,SQL;Data Analytics;Hands-on Practice,DA001
+DA003,Data Analytics: Statistics Foundations 3,TechBridge,Beginner,6,Statistics;Data Analytics;Hands-on Practice,DA002
+DA004,Data Analytics: Pandas Foundations 4,LearnLab,Beginner,8,Pandas;Data Analytics;Hands-on Practice,DA003
+DA005,Data Analytics: Data Visualization Foundations 5,OpenLearn Academy,Beginner,10,Data Visualization;Data Analytics;Hands-on Practice,DA004
+DA006,Data Analytics: Excel Foundations 6,SkillPath,Beginner,12,Excel;Data Analytics;Hands-on Practice,DA005
+DA007,Data Analytics: Data Analysis Foundations 7,TechBridge,Beginner,15,Data Analysis;Data Analytics;Hands-on Practice,DA006
+DA008,Data Analytics: Python Practical Skills 8,LearnLab,Intermediate,18,Python;Data Analytics;Hands-on Practice,DA007
+DA009,Data Analytics: SQL Practical Skills 9,OpenLearn Academy,Intermediate,20,SQL;Data Analytics;Hands-on Practice,DA008
+DA010,Data Analytics: Statistics Practical Skills 10,SkillPath,Intermediate,22,Statistics;Data Analytics;Hands-on Practice,DA009
+DA011,Data Analytics: Pandas Practical Skills 11,TechBridge,Intermediate,24,Pandas;Data Analytics;Hands-on Practice,DA010
+DA012,Data Analytics: Data Visualization Practical Skills 12,LearnLab,Intermediate,26,Data Visualization;Data Analytics;Hands-on Practice,DA011
+DA013,Data Analytics: Excel Practical Skills 13,OpenLearn Academy,Intermediate,28,Excel;Data Analytics;Hands-on Practice,DA012
+DA014,Data Analytics: Data Analysis Practical Skills 14,SkillPath,Intermediate,30,Data Analysis;Data Analytics;Hands-on Practice,DA013
+DA015,Data Analytics: Python Practical Skills 15,TechBridge,Intermediate,32,Python;Data Analytics;Hands-on Practice,DA014
+DA016,Data Analytics: SQL Advanced Project 16,LearnLab,Advanced,35,SQL;Data Analytics;Hands-on Practice,DA015
+DA017,Data Analytics: Statistics Advanced Project 17,OpenLearn Academy,Advanced,38,Statistics;Data Analytics;Hands-on Practice,DA016
+DA018,Data Analytics: Pandas Advanced Project 18,SkillPath,Advanced,40,Pandas;Data Analytics;Hands-on Practice,DA017
+DA019,Data Analytics: Data Visualization Advanced Project 19,TechBridge,Advanced,42,Data Visualization;Data Analytics;Hands-on Practice,DA018
+DA020,Data Analytics: Excel Advanced Project 20,LearnLab,Advanced,45,Excel;Data Analytics;Hands-on Practice,DA019
+ML001,Machine Learning: Python Foundations 1,OpenLearn Academy,Beginner,4,Python;Machine Learning;Hands-on Practice,
+ML002,Machine Learning: Mathematics Foundations 2,SkillPath,Beginner,5,Mathematics;Machine Learning;Hands-on Practice,ML001
+ML003,Machine Learning: Statistics Foundations 3,TechBridge,Beginner,6,Statistics;Machine Learning;Hands-on Practice,ML002
+ML004,Machine Learning: NumPy Foundations 4,LearnLab,Beginner,8,NumPy;Machine Learning;Hands-on Practice,ML003
+ML005,Machine Learning: Machine Learning Foundations 5,OpenLearn Academy,Beginner,10,Machine Learning;Hands-on Practice,ML004
+ML006,Machine Learning: Model Evaluation Foundations 6,SkillPath,Beginner,12,Model Evaluation;Machine Learning;Hands-on Practice,ML005
+ML007,Machine Learning: Python Foundations 7,TechBridge,Beginner,15,Python;Machine Learning;Hands-on Practice,ML006
+ML008,Machine Learning: Mathematics Practical Skills 8,LearnLab,Intermediate,18,Mathematics;Machine Learning;Hands-on Practice,ML007
+ML009,Machine Learning: Statistics Practical Skills 9,OpenLearn Academy,Intermediate,20,Statistics;Machine Learning;Hands-on Practice,ML008
+ML010,Machine Learning: NumPy Practical Skills 10,SkillPath,Intermediate,22,NumPy;Machine Learning;Hands-on Practice,ML009
+ML011,Machine Learning: Machine Learning Practical Skills 11,TechBridge,Intermediate,24,Machine Learning;Hands-on Practice,ML010
+ML012,Machine Learning: Model Evaluation Practical Skills 12,LearnLab,Intermediate,26,Model Evaluation;Machine Learning;Hands-on Practice,ML011
+ML013,Machine Learning: Python Practical Skills 13,OpenLearn Academy,Intermediate,28,Python;Machine Learning;Hands-on Practice,ML012
+ML014,Machine Learning: Mathematics Practical Skills 14,SkillPath,Intermediate,30,Mathematics;Machine Learning;Hands-on Practice,ML013
+ML015,Machine Learning: Statistics Practical Skills 15,TechBridge,Intermediate,32,Statistics;Machine Learning;Hands-on Practice,ML014
+ML016,Machine Learning: NumPy Advanced Project 16,LearnLab,Advanced,35,NumPy;Machine Learning;Hands-on Practice,ML015
+ML017,Machine Learning: Machine Learning Advanced Project 17,OpenLearn Academy,Advanced,38,Machine Learning;Hands-on Practice,ML016
+ML018,Machine Learning: Model Evaluation Advanced Project 18,SkillPath,Advanced,40,Model Evaluation;Machine Learning;Hands-on Practice,ML017
+ML019,Machine Learning: Python Advanced Project 19,TechBridge,Advanced,42,Python;Machine Learning;Hands-on Practice,ML018
+ML020,Machine Learning: Mathematics Advanced Project 20,LearnLab,Advanced,45,Mathematics;Machine Learning;Hands-on Practice,ML019
+WD001,Web Development: HTML Foundations 1,OpenLearn Academy,Beginner,4,HTML;Web Development;Hands-on Practice,
+WD002,Web Development: CSS Foundations 2,SkillPath,Beginner,5,CSS;Web Development;Hands-on Practice,WD001
+WD003,Web Development: JavaScript Foundations 3,TechBridge,Beginner,6,JavaScript;Web Development;Hands-on Practice,WD002
+WD004,Web Development: Frontend Foundations 4,LearnLab,Beginner,8,Frontend;Web Development;Hands-on Practice,WD003
+WD005,Web Development: Backend Foundations 5,OpenLearn Academy,Beginner,10,Backend;Web Development;Hands-on Practice,WD004
+WD006,Web Development: APIs Foundations 6,SkillPath,Beginner,12,APIs;Web Development;Hands-on Practice,WD005
+WD007,Web Development: Web Development Foundations 7,TechBridge,Beginner,15,Web Development;Hands-on Practice,WD006
+WD008,Web Development: HTML Practical Skills 8,LearnLab,Intermediate,18,HTML;Web Development;Hands-on Practice,WD007
+WD009,Web Development: CSS Practical Skills 9,OpenLearn Academy,Intermediate,20,CSS;Web Development;Hands-on Practice,WD008
+WD010,Web Development: JavaScript Practical Skills 10,SkillPath,Intermediate,22,JavaScript;Web Development;Hands-on Practice,WD009
+WD011,Web Development: Frontend Practical Skills 11,TechBridge,Intermediate,24,Frontend;Web Development;Hands-on Practice,WD010
+WD012,Web Development: Backend Practical Skills 12,LearnLab,Intermediate,26,Backend;Web Development;Hands-on Practice,WD011
+WD013,Web Development: APIs Practical Skills 13,OpenLearn Academy,Intermediate,28,APIs;Web Development;Hands-on Practice,WD012
+WD014,Web Development: Web Development Practical Skills 14,SkillPath,Intermediate,30,Web Development;Hands-on Practice,WD013
+WD015,Web Development: HTML Practical Skills 15,TechBridge,Intermediate,32,HTML;Web Development;Hands-on Practice,WD014
+WD016,Web Development: CSS Advanced Project 16,LearnLab,Advanced,35,CSS;Web Development;Hands-on Practice,WD015
+WD017,Web Development: JavaScript Advanced Project 17,OpenLearn Academy,Advanced,38,JavaScript;Web Development;Hands-on Practice,WD016
+WD018,Web Development: Frontend Advanced Project 18,SkillPath,Advanced,40,Frontend;Web Development;Hands-on Practice,WD017
+WD019,Web Development: Backend Advanced Project 19,TechBridge,Advanced,42,Backend;Web Development;Hands-on Practice,WD018
+WD020,Web Development: APIs Advanced Project 20,LearnLab,Advanced,45,APIs;Web Development;Hands-on Practice,WD019
+CY001,Cybersecurity: Networking Foundations 1,OpenLearn Academy,Beginner,4,Networking;Cybersecurity;Hands-on Practice,
+CY002,Cybersecurity: Linux Foundations 2,SkillPath,Beginner,5,Linux;Cybersecurity;Hands-on Practice,CY001
+CY003,Cybersecurity: Security Foundations 3,TechBridge,Beginner,6,Security;Cybersecurity;Hands-on Practice,CY002
+CY004,Cybersecurity: Cryptography Foundations 4,LearnLab,Beginner,8,Cryptography;Cybersecurity;Hands-on Practice,CY003
+CY005,Cybersecurity: Cybersecurity Foundations 5,OpenLearn Academy,Beginner,10,Cybersecurity;Hands-on Practice,CY004
+CY006,Cybersecurity: Risk Management Foundations 6,SkillPath,Beginner,12,Risk Management;Cybersecurity;Hands-on Practice,CY005
+CY007,Cybersecurity: Networking Foundations 7,TechBridge,Beginner,15,Networking;Cybersecurity;Hands-on Practice,CY006
+CY008,Cybersecurity: Linux Practical Skills 8,LearnLab,Intermediate,18,Linux;Cybersecurity;Hands-on Practice,CY007
+CY009,Cybersecurity: Security Practical Skills 9,OpenLearn Academy,Intermediate,20,Security;Cybersecurity;Hands-on Practice,CY008
+CY010,Cybersecurity: Cryptography Practical Skills 10,SkillPath,Intermediate,22,Cryptography;Cybersecurity;Hands-on Practice,CY009
+CY011,Cybersecurity: Cybersecurity Practical Skills 11,TechBridge,Intermediate,24,Cybersecurity;Hands-on Practice,CY010
+CY012,Cybersecurity: Risk Management Practical Skills 12,LearnLab,Intermediate,26,Risk Management;Cybersecurity;Hands-on Practice,CY011
+CY013,Cybersecurity: Networking Practical Skills 13,OpenLearn Academy,Intermediate,28,Networking;Cybersecurity;Hands-on Practice,CY012
+CY014,Cybersecurity: Linux Practical Skills 14,SkillPath,Intermediate,30,Linux;Cybersecurity;Hands-on Practice,CY013
+CY015,Cybersecurity: Security Practical Skills 15,TechBridge,Intermediate,32,Security;Cybersecurity;Hands-on Practice,CY014
+CY016,Cybersecurity: Cryptography Advanced Project 16,LearnLab,Advanced,35,Cryptography;Cybersecurity;Hands-on Practice,CY015
+CY017,Cybersecurity: Cybersecurity Advanced Project 17,OpenLearn Academy,Advanced,38,Cybersecurity;Hands-on Practice,CY016
+CY018,Cybersecurity: Risk Management Advanced Project 18,SkillPath,Advanced,40,Risk Management;Cybersecurity;Hands-on Practice,CY017
+CY019,Cybersecurity: Networking Advanced Project 19,TechBridge,Advanced,42,Networking;Cybersecurity;Hands-on Practice,CY018
+CY020,Cybersecurity: Linux Advanced Project 20,LearnLab,Advanced,45,Linux;Cybersecurity;Hands-on Practice,CY019
+CL001,Cloud Computing: Linux Foundations 1,OpenLearn Academy,Beginner,4,Linux;Cloud Computing;Hands-on Practice,
+CL002,Cloud Computing: Networking Foundations 2,SkillPath,Beginner,5,Networking;Cloud Computing;Hands-on Practice,CL001
+CL003,Cloud Computing: Cloud Foundations 3,TechBridge,Beginner,6,Cloud;Cloud Computing;Hands-on Practice,CL002
+CL004,Cloud Computing: AWS Foundations 4,LearnLab,Beginner,8,AWS;Cloud Computing;Hands-on Practice,CL003
+CL005,Cloud Computing: Docker Foundations 5,OpenLearn Academy,Beginner,10,Docker;Cloud Computing;Hands-on Practice,CL004
+CL006,Cloud Computing: DevOps Foundations 6,SkillPath,Beginner,12,DevOps;Cloud Computing;Hands-on Practice,CL005
+CL007,Cloud Computing: Linux Foundations 7,TechBridge,Beginner,15,Linux;Cloud Computing;Hands-on Practice,CL006
+CL008,Cloud Computing: Networking Practical Skills 8,LearnLab,Intermediate,18,Networking;Cloud Computing;Hands-on Practice,CL007
+CL009,Cloud Computing: Cloud Practical Skills 9,OpenLearn Academy,Intermediate,20,Cloud;Cloud Computing;Hands-on Practice,CL008
+CL010,Cloud Computing: AWS Practical Skills 10,SkillPath,Intermediate,22,AWS;Cloud Computing;Hands-on Practice,CL009
+CL011,Cloud Computing: Docker Practical Skills 11,TechBridge,Intermediate,24,Docker;Cloud Computing;Hands-on Practice,CL010
+CL012,Cloud Computing: DevOps Practical Skills 12,LearnLab,Intermediate,26,DevOps;Cloud Computing;Hands-on Practice,CL011
+CL013,Cloud Computing: Linux Practical Skills 13,OpenLearn Academy,Intermediate,28,Linux;Cloud Computing;Hands-on Practice,CL012
+CL014,Cloud Computing: Networking Practical Skills 14,SkillPath,Intermediate,30,Networking;Cloud Computing;Hands-on Practice,CL013
+CL015,Cloud Computing: Cloud Practical Skills 15,TechBridge,Intermediate,32,Cloud;Cloud Computing;Hands-on Practice,CL014
+CL016,Cloud Computing: AWS Advanced Project 16,LearnLab,Advanced,35,AWS;Cloud Computing;Hands-on Practice,CL015
+CL017,Cloud Computing: Docker Advanced Project 17,OpenLearn Academy,Advanced,38,Docker;Cloud Computing;Hands-on Practice,CL016
+CL018,Cloud Computing: DevOps Advanced Project 18,SkillPath,Advanced,40,DevOps;Cloud Computing;Hands-on Practice,CL017
+CL019,Cloud Computing: Linux Advanced Project 19,TechBridge,Advanced,42,Linux;Cloud Computing;Hands-on Practice,CL018
+CL020,Cloud Computing: Networking Advanced Project 20,LearnLab,Advanced,45,Networking;Cloud Computing;Hands-on Practice,CL019
+DS001,Data Science: Python Foundations 1,OpenLearn Academy,Beginner,4,Python;Data Science;Hands-on Practice,
+DS002,Data Science: Statistics Foundations 2,SkillPath,Beginner,5,Statistics;Data Science;Hands-on Practice,DS001
+DS003,Data Science: Pandas Foundations 3,TechBridge,Beginner,6,Pandas;Data Science;Hands-on Practice,DS002
+DS004,Data Science: Data Visualization Foundations 4,LearnLab,Beginner,8,Data Visualization;Data Science;Hands-on Practice,DS003
+DS005,Data Science: Machine Learning Foundations 5,OpenLearn Academy,Beginner,10,Machine Learning;Data Science;Hands-on Practice,DS004
+DS006,Data Science: Data Science Foundations 6,SkillPath,Beginner,12,Data Science;Hands-on Practice,DS005
+DS007,Data Science: Python Foundations 7,TechBridge,Beginner,15,Python;Data Science;Hands-on Practice,DS006
+DS008,Data Science: Statistics Practical Skills 8,LearnLab,Intermediate,18,Statistics;Data Science;Hands-on Practice,DS007
+DS009,Data Science: Pandas Practical Skills 9,OpenLearn Academy,Intermediate,20,Pandas;Data Science;Hands-on Practice,DS008
+DS010,Data Science: Data Visualization Practical Skills 10,SkillPath,Intermediate,22,Data Visualization;Data Science;Hands-on Practice,DS009
+DS011,Data Science: Machine Learning Practical Skills 11,TechBridge,Intermediate,24,Machine Learning;Data Science;Hands-on Practice,DS010
+DS012,Data Science: Data Science Practical Skills 12,LearnLab,Intermediate,26,Data Science;Hands-on Practice,DS011
+DS013,Data Science: Python Practical Skills 13,OpenLearn Academy,Intermediate,28,Python;Data Science;Hands-on Practice,DS012
+DS014,Data Science: Statistics Practical Skills 14,SkillPath,Intermediate,30,Statistics;Data Science;Hands-on Practice,DS013
+DS015,Data Science: Pandas Practical Skills 15,TechBridge,Intermediate,32,Pandas;Data Science;Hands-on Practice,DS014
+DS016,Data Science: Data Visualization Advanced Project 16,LearnLab,Advanced,35,Data Visualization;Data Science;Hands-on Practice,DS015
+DS017,Data Science: Machine Learning Advanced Project 17,OpenLearn Academy,Advanced,38,Machine Learning;Data Science;Hands-on Practice,DS016
+DS018,Data Science: Data Science Advanced Project 18,SkillPath,Advanced,40,Data Science;Hands-on Practice,DS017
+DS019,Data Science: Python Advanced Project 19,TechBridge,Advanced,42,Python;Data Science;Hands-on Practice,DS018
+DS020,Data Science: Statistics Advanced Project 20,LearnLab,Advanced,45,Statistics;Data Science;Hands-on Practice,DS019
